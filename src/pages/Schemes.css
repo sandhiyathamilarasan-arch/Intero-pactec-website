@@ -1,0 +1,257 @@
+.schemes-page {
+  --scheme-red: #b51220;
+  --scheme-ink: #202a32;
+  --scheme-muted: #606a73;
+
+  min-height: calc(100vh - 88px);
+  background: #f5f6f7;
+  color: var(--scheme-ink);
+}
+
+.schemes-hero {
+  padding: clamp(58px, 8vw, 96px) 24px 72px;
+  text-align: center;
+  background: linear-gradient(135deg, #ffffff 0%, #f6f7f8 100%);
+  border-bottom: 1px solid #e7e9eb;
+}
+
+.schemes-eyebrow {
+  color: var(--scheme-red);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.schemes-hero h1 {
+  margin: 16px 0 12px;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -1.7px;
+}
+
+.schemes-hero p {
+  max-width: 670px;
+  margin: 0 auto;
+  color: var(--scheme-muted);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.schemes-content {
+  width: min(1120px, 90%);
+  margin: 0 auto;
+  padding: 46px 0 96px;
+}
+
+.schemes-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 26px;
+  padding: 18px 20px;
+  color: #4e5962;
+  background: #fff8e8;
+  border: 1px solid #f0e2bd;
+  border-radius: 8px;
+}
+
+.schemes-notice svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: #9a6a10;
+}
+
+.schemes-notice p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.schemes-list {
+  display: grid;
+  gap: 14px;
+}
+
+.scheme-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e3e6e8;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(32, 42, 50, 0.035);
+}
+
+.scheme-summary {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) 24px;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 25px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.scheme-summary::-webkit-details-marker {
+  display: none;
+}
+
+.scheme-number {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--scheme-red);
+  background: #fff0f1;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.scheme-summary-copy {
+  display: grid;
+  gap: 4px;
+}
+
+.scheme-type {
+  color: var(--scheme-red);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.scheme-summary-copy strong {
+  color: var(--scheme-ink);
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.scheme-subtitle {
+  color: var(--scheme-muted);
+  font-size: 13px;
+}
+
+.scheme-chevron {
+  color: #65707a;
+  transition: transform 0.2s ease;
+}
+
+.scheme-card[open] .scheme-chevron {
+  transform: rotate(180deg);
+}
+
+.scheme-card[open] .scheme-summary {
+  border-bottom: 1px solid #eceef0;
+}
+
+.scheme-details {
+  padding: 24px 30px 28px 91px;
+}
+
+.scheme-purpose {
+  margin: 0 0 22px;
+  color: #46515a;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.scheme-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+}
+
+.scheme-details h2 {
+  margin: 0 0 12px;
+  color: var(--scheme-ink);
+  font-size: 15px;
+}
+
+.scheme-details ul,
+.scheme-details ol {
+  display: grid;
+  gap: 9px;
+  margin: 0;
+  padding-left: 20px;
+  color: var(--scheme-muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.scheme-details li::marker {
+  color: var(--scheme-red);
+  font-weight: 700;
+}
+
+.scheme-note {
+  margin: 22px 0 0;
+  padding: 14px 16px;
+  color: #5a4a2b;
+  background: #fff8e8;
+  border-left: 3px solid #d5a645;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.scheme-steps {
+  margin-top: 24px;
+}
+
+.scheme-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid #eceef0;
+}
+
+.scheme-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--scheme-red);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.scheme-links a:hover {
+  color: #850e19;
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .schemes-content {
+    width: min(100% - 32px, 600px);
+    padding: 30px 0 65px;
+  }
+
+  .scheme-summary {
+    grid-template-columns: 40px minmax(0, 1fr) 20px;
+    gap: 12px;
+    padding: 18px 16px;
+  }
+
+  .scheme-number {
+    width: 38px;
+    height: 38px;
+  }
+
+  .scheme-summary-copy strong {
+    font-size: 16px;
+  }
+
+  .scheme-details {
+    padding: 20px 18px 24px;
+  }
+
+  .scheme-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scheme-chevron {
+    transition: none;
+  }
+}

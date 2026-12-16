@@ -1,0 +1,420 @@
+
+/* =====================================
+   INTERO PACTEC - HOME PAGE
+===================================== */
+
+.home-page {
+  --red: #b51220;
+  --dark: #202a32;
+  --grey: #555b60;
+
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: var(--dark);
+  font-family: inherit;
+}
+
+.home-page a {
+  text-decoration: none;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.home-hero {
+  position: relative;
+  width: 100%;
+  min-height: 680px;
+  background: linear-gradient(115deg, #ffffff 0%, #ffffff 48%, #f7f8f9 100%);
+  overflow: hidden;
+}
+
+.hero-container {
+  width: 92%;
+  max-width: 1500px;
+  min-height: 680px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  column-gap: 24px;
+  align-items: center;
+}
+
+/* LEFT CONTENT */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 55px 0;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 30px;
+
+  color: var(--red);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.hero-eyebrow span {
+  width: 48px;
+  height: 3px;
+  background: var(--red);
+}
+
+.hero-content h1 {
+  margin: 0;
+
+  color: var(--dark);
+  font-size: clamp(45px, 5.2vw, 76px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+}
+
+.hero-content h1 span {
+  color: var(--red);
+}
+
+.hero-description {
+  max-width: 590px;
+  margin: 25px 0;
+
+  color: var(--grey);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* RIGHT IMAGE AREA */
+
+.hero-visual {
+  position: relative;
+  width: 100%;
+  height: 680px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  background: transparent;
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(32, 42, 50, 0.13);
+}
+
+.hero-red-shape {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero-red-shape::before,
+.hero-red-shape::after {
+  position: absolute;
+  top: -15%;
+  width: 34px;
+  height: 135%;
+  content: "";
+  transform: rotate(30deg);
+  transform-origin: center;
+}
+
+.hero-red-shape::before {
+  right: 27%;
+  background: rgba(181, 18, 32, 0.24);
+}
+
+.hero-red-shape::after {
+  right: 3%;
+  width: 48px;
+  background: rgba(181, 18, 32, 0.92);
+}
+
+.hero-machine-image {
+  position: relative;
+  z-index: 1;
+
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+  padding: 0;
+  filter: none;
+}
+
+/* BOTTOM RED BORDER */
+
+.hero-bottom-line {
+  width: 100%;
+  height: 3px;
+  background: var(--red);
+}
+
+/* =====================================
+   VIDEO SECTION
+===================================== */
+
+.home-video {
+  padding: 88px 6%;
+  background: #f6f7f8;
+}
+
+.video-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.section-eyebrow span {
+  width: 28px;
+  height: 3px;
+  background: var(--red);
+}
+
+.video-heading h2 {
+  margin: 18px 0 14px;
+  color: var(--dark);
+  font-size: clamp(30px, 4vw, 45px);
+  line-height: 1.2;
+}
+
+.video-heading h2 span {
+  color: var(--red);
+}
+
+.video-heading p {
+  max-width: 600px;
+  margin: 0 auto 35px;
+
+  color: var(--grey);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 600px;
+
+  overflow: hidden;
+  background: #eeeeee;
+  border: 1px solid #e5e5e5;
+  border-bottom: 4px solid var(--red);
+  border-radius: 12px;
+  box-shadow: 0 18px 45px rgba(32, 42, 50, 0.1);
+}
+
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.youtube-channel-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 22px;
+
+  color: var(--red);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.youtube-channel-link:hover {
+  color: #850d18;
+}
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.home-about {
+  padding: 100px 6%;
+  background: #ffffff;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 75px;
+  align-items: center;
+}
+
+.about-label h2 {
+  margin: 20px 0 0;
+
+  color: var(--dark);
+  font-size: clamp(32px, 3.5vw, 45px);
+  line-height: 1.2;
+}
+
+.about-label h2 span {
+  display: block;
+  color: var(--red);
+}
+
+.about-content p {
+  margin: 0 0 20px;
+
+  color: var(--grey);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: 8px;
+
+  color: var(--red);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.text-link:hover {
+  color: #850d18;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1000px) {
+  .hero-container {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    column-gap: 18px;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .hero-visual {
+    height: 560px;
+  }
+
+  .hero-machine-image {
+    object-position: center;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .about-container {
+    gap: 35px;
+  }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+  .home-hero {
+    min-height: auto;
+  }
+
+  .hero-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    padding: 50px 0 30px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(38px, 9vw, 55px);
+    letter-spacing: -1px;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-visual {
+    height: 400px;
+    border-radius: 12px;
+  }
+
+  .hero-machine-image {
+    width: 100%;
+  }
+
+  .hero-red-shape::before {
+    right: 22%;
+  }
+
+  .hero-red-shape::after {
+    right: -2%;
+  }
+
+  .home-video,
+  .home-about {
+    padding: 55px 5%;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .video-heading h2 {
+    font-size: 31px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 420px) {
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-visual {
+    height: 320px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-machine-image { transition: none; }
+}
+
